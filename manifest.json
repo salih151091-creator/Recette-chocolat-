@@ -1,0 +1,16 @@
+{
+  "name": "Labo Chocolat - Formulation",
+  "short_name": "Labo Chocolat",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#2b1b17",
+  "theme_color": "#4a2c2a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://flaticon.com",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
